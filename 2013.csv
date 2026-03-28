@@ -1,0 +1,501 @@
+Company,Weight,NewName,Ticker,Founded,HQ Location,GICS Sector,Subsector,YearFound
+"Apple, Inc.",2.897,Apple,AAPL,1977,"Cupertino, California",Information Technology,"Technology Hardware, Storage & Peripherals",1977
+Exxon Mobil Corp.,2.532,Exxon Mobil,XOM,1999,"Irving, Texas",Energy,Integrated Oil & Gas,1999
+Microsoft Corp.,1.688,Microsoft,MSFT,1975,"Redmond, Washington",Information Technology,Systems Software,1975
+"Google, Inc. (Class A)",1.638,Alphabet,GOOG,1998,"Mountain View, California",Communication Services,Interactive Media & Services,1998
+Johnson & Johnson,1.633,Johnson Johnson,JNJ,1886,"New Brunswick, New Jersey",Health Care,Pharmaceuticals,1886
+General Electric Co.,1.627,GE Aerospace,GE,1892,"Evendale, Ohio",Industrials,Aerospace & Defense,1892
+Chevron Corp.,1.57,Chevron Texaco,CVX,1879,"Houston, Texas",Energy,Integrated Oil & Gas,1879
+The Procter & Gamble Co.,1.384,Procter Gamble,PG,1837,"Cincinnati, Ohio",Consumer Staples,Personal Care Products,1837
+"Berkshire Hathaway, Inc.(Class B)",1.366,Berkshire Hathaway,BRK.B,1839,"Omaha, Nebraska",Financials,Multi-Sector Holdings,1839
+Wells Fargo & Co.,1.335,Wells Fargo,WFC,1852,"San Francisco, California",Financials,Diversified Banks,1852
+JPMorgan Chase & Co.,1.301,JPMorgan Chase,JPM,2000 (1799 / 1871),"New York City, New York",Financials,Diversified Banks,1799
+International Business Machines Corp.,1.275,IBM,IBM,1911,"Armonk, New York",Information Technology,IT Consulting & Other Services,1911
+"Pfizer, Inc.",1.271,Pfizer,PFE,1849,"New York City, New York",Health Care,Pharmaceuticals,1849
+"AT&T, Inc.",1.201,ATT,T,1983 (1885),"Dallas, Texas",Communication Services,Integrated Telecommunication Services,1885
+Bank of America Corp.,0.991,Bank of America,BAC,1998 (1923 / 1874),"Charlotte, North Carolina",Financials,Diversified Banks,1874
+"Citigroup, Inc.",0.985,Citigroup,C,1998,"New York City, New York",Financials,Diversified Banks,1998
+The Coca-Cola Co.,0.966,Coca Cola,KO,1886,"Atlanta, Georgia",Consumer Staples,Soft Drinks & Non-alcoholic Beverages,1886
+"Philip Morris International, Inc.",0.937,Philip Morris,PM,2008 (1847),"New York City, New York",Consumer Staples,Tobacco,1847
+"Merck & Co., Inc.",0.932,Merck,MRK,1891,"Kenilworth, New Jersey",Health Care,Pharmaceuticals,1891
+"Verizon Communications, Inc.",0.893,Verizon,VZ,1983 (1877),"New York City, New York",Communication Services,Integrated Telecommunication Services,1877
+"Cisco Systems, Inc.",0.84,Cisco,CSCO,1984,"San Jose, California",Information Technology,Communications Equipment,1984
+"PepsiCo, Inc.",0.82,Pepsi,PEP,1898,"Purchase, New York",Consumer Staples,Soft Drinks & Non-alcoholic Beverages,1898
+"Wal-Mart Stores, Inc.",0.805,Walmart,WMT,1962,"Bentonville, Arkansas",Consumer Staples,Consumer Staples Merchandise Retail,1962
+Oracle Corp.,0.791,Oracle,ORCL,1977,"Austin, Texas",Information Technology,Application Software,1977
+Comcast Corp. (Class A),0.79,Comcast,CMCSA,1963,"Philadelphia, Pennsylvania",Communication Services,Cable & Satellite,1963
+"Schlumberger, Ltd.",0.782,Schlumberger,SLB,1926,"Houston, Texas",Energy,Oil & Gas Equipment & Services,1926
+"Amazon.com, Inc.",0.773,Amazon,AMZN,1994,"Seattle, Washington",Consumer Discretionary,Broadline Retail,1994
+"QUALCOMM, Inc.",0.773,QUALCOMM,QCOM,1985,"San Diego, California",Information Technology,Semiconductors,1985
+Intel Corp.,0.763,Intel,INTC,1968,"Santa Clara, California",Information Technology,Semiconductors,1968
+"The Home Depot, Inc.",0.727,Home Depot,HD,1978,"Atlanta, Georgia",Consumer Discretionary,Home Improvement Retail,1978
+The Walt Disney Co.,0.717,Disney,DIS,1923,"Burbank, California",Communication Services,Movies & Entertainment,1923
+"Visa, Inc. (Class A)",0.659,Visa,V,1958,"San Francisco, California",Financials,Transaction & Payment Processing Services,1958
+McDonald’s Corp.,0.644,Mc Donalds,MCD,1940,"Chicago, Illinois",Consumer Discretionary,Restaurants,1940
+"Gilead Sciences, Inc.",0.643,Gilead,GILD,1987,"Foster City, California",Health Care,Biotechnology,1987
+United Technologies Corp.,0.608,United Technologies,UTX,1934.0,"Hartford, Connecticut",Industrials,Aerospace & Defense,1934
+ConocoPhillips,0.567,Conoco Phillips,PSX,2012 (1917),"Houston, Texas",Energy,Oil & Gas Refining & Marketing,1917
+"Amgen, Inc.",0.564,Amgen,AMGN,1980,"Thousand Oaks, California",Health Care,Biotechnology,1980
+The Boeing Co.,0.545,Boeing,BA,1916,"Arlington, Virginia",Industrials,Aerospace & Defense,1916
+3M Co.,0.518,3M,MMM,1902,"Saint Paul, Minnesota",Industrials,Industrial Conglomerates,1902
+Bristol-Myers Squibb Co.,0.509,Bristol Myers Squibb,BMY,1989 (1887),"New York City, New York",Health Care,Pharmaceuticals,1887
+Occidental Petroleum Corp.,0.503,Occidental Petroleum,OXY,1920,"Houston, Texas",Energy,Oil & Gas Exploration & Production,1920
+"UnitedHealth Group, Inc.",0.489,United Health,UNH,1977,"Eden Prairie, Minnesota",Health Care,Managed Health Care,1977
+Union Pacific Corp.,0.482,Union Pacific,UNP,1862,"Omaha, Nebraska",Industrials,Rail Transportation,1862
+"American International Group, Inc.",0.479,AIG,AIG,1919,"New York City, New York",Financials,Multi-line Insurance,1919
+"AbbVie, Inc.",0.473,AbbVie,ABBV,2013 (1888),"North Chicago, Illinois",Health Care,Biotechnology,1888
+"MasterCard, Inc. (Class A)",0.469,Master Card,MA,1966,"Harrison, New York",Financials,Transaction & Payment Processing Services,1966
+American Express Co.,0.469,American Express,AXP,1850,"New York City, New York",Financials,Consumer Finance,1850
+CVS Caremark Corp.,0.465,CVS Health,CVS,1996,"Woonsocket, Rhode Island",Health Care,Health Care Services,1996
+"Altria Group, Inc.",0.46,Altria,MO,1985,"Richmond, Virginia",Consumer Staples,Tobacco,1985
+U.S. Bancorp,0.451,US Bancorp,USB,1968,"Minneapolis, Minnesota",Financials,Diversified Banks,1968
+"Twenty-First Century Fox, Inc. (Class A)",0.446,Twenty First Century Fox,FOX,2013.0,"New York, New York",Communication Services,Movies & Entertainment,2013
+Ford Motor Co.,0.444,Ford Motor,F,1903,"Dearborn, Michigan",Consumer Discretionary,Automobile Manufacturers,1903
+"The Goldman Sachs Group, Inc.",0.442,Goldman Sachs,GS,1869,"New York City, New York",Financials,Investment Banking & Brokerage,1869
+"United Parcel Service, Inc.(Class B)",0.441,United Parcel Service,UPS,1907,"Sandy Springs, Georgia",Industrials,Air Freight & Logistics,1907
+"Honeywell International, Inc.",0.436,Honeywell,HON,1906,"Charlotte, North Carolina",Industrials,Industrial Conglomerates,1906
+"eBay, Inc.",0.435,Ebay,EBAY,1995,"San Jose, California",Consumer Discretionary,Broadline Retail,1995
+Celgene Corp.,0.423,Celgene,CELG,1986.0,"Summit, New Jersey",Health Care,Biotechnology,1986
+"Time Warner, Inc.",0.405,Warner Bros Discovery,WBD,2022 (Warner Bros. 1923),"New York City, New York",Communication Services,Broadcasting,1923
+Starbucks Corp.,0.387,Starbucks,SBUX,1971,"Seattle, Washington",Consumer Discretionary,Restaurants,1971
+"Biogen Idec, Inc.",0.381,Biogen Idec,BIIB,1978,"Cambridge, Massachusetts",Health Care,Biotechnology,1978
+"Mondelez International, Inc. (Class A)",0.374,Mondelez,MDLZ,2012,"Chicago, Illinois",Consumer Staples,Packaged Foods & Meats,2012
+Monsanto Co.,0.372,Monsanto,MON,1901.0,"Creve Coeur, Missouri",Materials,Fertilizers & Agricultural Chemicals,1901
+"NIKE, Inc. (Class B)",0.363,NIKE,NKE,1964,"Washington County, Oregon",Consumer Discretionary,"Apparel, Accessories & Luxury Goods",1964
+E. I. du Pont de Nemours & Co.,0.362,Du Pont,DD,2017 (1802),"Wilmington, Delaware",Materials,Specialty Chemicals,1802
+EMC Corp.,0.356,EMC,EMC,1979.0,"Hopkinton, Massachusetts",Information Technology,IT Consulting & Services,1979
+"Medtronic, Inc.",0.355,Medtronic,MDT,1949,"Galway, Ireland",Health Care,Health Care Equipment,1949
+"Caterpillar, Inc.",0.355,Caterpillar,CAT,1925,"Irving, Texas",Industrials,Construction Machinery & Heavy Transportation Equipment,1925
+"MetLife, Inc.",0.351,Met Life,MET,1868,"New York City, New York",Financials,Life & Health Insurance,1868
+Colgate-Palmolive Co.,0.349,Colgate Palmolive,CL,1806,"New York City, New York",Consumer Staples,Household Products,1806
+"priceline.com, Inc.",0.349,Priceline,PCLN,1997.0,"Norwalk, Connecticut",Consumer Discretionary,Internet & Direct Marketing Retail,1997
+Abbott Laboratories,0.345,Abbott,ABT,1888,"North Chicago, Illinois",Health Care,Health Care Equipment,1888
+Express Scripts Holding Co.,0.337,Express Scripts,ESRX,1986.0,"Cool Valley, Missouri",Health Care,Health Care Distributors,1986
+Costco Wholesale Corp.,0.335,Costco,COST,1976,"Issaquah, Washington",Consumer Staples,Consumer Staples Merchandise Retail,1976
+"Lowe’s Cos., Inc.",0.335,Lowes,LOW,1904/1946/1959,"Mooresville, North Carolina",Consumer Discretionary,Home Improvement Retail,1904
+Eli Lilly & Co.,0.335,Eli Lilly,LLY,1876,"Indianapolis, Indiana",Health Care,Pharmaceuticals,1876
+Accenture PLC (Class A),0.318,Accenture,ACN,1989,"Dublin, Ireland",Information Technology,IT Consulting & Other Services,1989
+Duke Energy Corp.,0.314,Duke Energy,DUK,1904,"Charlotte, North Carolina",Utilities,Electric Utilities,1904
+Walgreen Co.,0.313,Walgreens Boots Alliance,WBA,2014,"Deerfield, Illinois",Consumer Staples,Drug Retail,2014
+Anadarko Petroleum Corp.,0.311,Anadarko Petroleum,APC,1959,"The Woodlands, Texas",Energy,Oil & Gas Exploration & Production,1959
+The Dow Chemical Co.,0.31,Dow Chemical,DOW,1897.0,"Midland, Michigan",Materials,Diversified Chemicals,1897
+Emerson Electric Co.,0.309,Emerson Electric,EMR,1890,"Ferguson, Missouri",Industrials,Electrical Components & Equipment,1890
+"Simon Property Group, Inc.",0.307,Simon Property,SPG,2003,"Indianapolis, Indiana",Real Estate,Retail REITs,2003
+"EOG Resources, Inc.",0.307,EOG Resources,EOG,1999,"Houston, Texas",Energy,Oil & Gas Exploration & Production,1999
+"Texas Instruments, Inc.",0.298,Texas Instruments,TXN,1930,"Dallas, Texas",Information Technology,Semiconductors,1930
+Danaher Corp.,0.277,Danaher,DHR,1969,"Washington, D.C.",Health Care,Life Sciences Tools & Services,1969
+Halliburton Co.,0.272,Halliburton,HAL,1919,"Houston, Texas",Energy,Oil & Gas Equipment & Services,1919
+"TJX Cos., Inc.",0.271,TJX,TJX,1987,"Framingham, Massachusetts",Consumer Discretionary,Apparel Retail,1987
+Target Corp.,0.27,Target,TGT,1902,"Minneapolis, Minnesota",Consumer Staples,Consumer Staples Merchandise Retail,1902
+Hewlett-Packard Co.,0.27,HP,HPQ,1939 (2015),"Palo Alto, California",Information Technology,"Technology Hardware, Storage & Peripherals",1939
+Capital One Financial Corp.,0.268,Capital One,COF,1994,"Tysons Corner, Virginia",Financials,Consumer Finance,1994
+"PNC Financial Services Group, Inc.",0.256,PNC Financial Services,PNC,1845,"Pittsburgh, Pennsylvania",Financials,Diversified Banks,1845
+Morgan Stanley,0.251,Morgan Stanley,MS,1935,"New York City, New York",Financials,Investment Banking & Brokerage,1935
+Kimberly-Clark Corp.,0.243,Kimberly Clark,KMB,1872,"Irving, Texas",Consumer Staples,Household Products,1872
+"Viacom, Inc. (Class B)",0.243,Paramount Skydance,PSKY,2025 (Paramount Pictures 1912),"Los Angeles, California",Communication Services,Movies & Entertainment,1912
+"Prudential Financial, Inc.",0.242,Prudential Financial,PRU,1875,"Newark, New Jersey",Financials,Life & Health Insurance,1875
+"Dominion Resources, Inc.",0.241,Dominion,D,1983,"Richmond, Virginia",Utilities,Multi-Utilities,1983
+Southern Co.,0.239,Southern,SO,1945,"Atlanta, Georgia",Utilities,Electric Utilities,1945
+"Baxter International, Inc.",0.239,Baxter,BAX,1931,"Deerfield, Illinois",Health Care,Health Care Equipment,1931
+"Praxair, Inc.",0.237,Praxair,PX,1907.0,"Danbury, Connecticut",Materials,Industrial Gases,1907
+Phillips 66,0.236,Conoco Phillips,PSX,2012 (1917),"Houston, Texas",Energy,Oil & Gas Refining & Marketing,1917
+The Bank of New York Mellon Corp.,0.234,BNY Mellon,BK,1784,"New York City, New York",Financials,Asset Management & Custody Banks,1784
+"Automatic Data Processing, Inc.",0.234,Automatic Data Processing,ADP,1949,"Roseland, New Jersey",Industrials,Human Resource & Employment Services,1949
+Lockheed Martin Corp.,0.23,Lockheed Martin,LMT,1995,"Bethesda, Maryland",Industrials,Aerospace & Defense,1995
+Apache Corp.,0.23,Apache,APA,1954,"Houston, Texas",Energy,Oil & Gas Exploration & Production,1954
+"Freeport-McMoRan Copper & Gold, Inc.",0.229,Freeport McMoRan,FCX,1912,"Phoenix, Arizona",Materials,Copper,1912
+"NextEra Energy, Inc.",0.227,Next Era Energy,NEE,1984 (1925),"Juno Beach, Florida",Utilities,Multi-Utilities,1925
+FedEx Corp.,0.227,Fed Ex,FDX,1971,"Memphis, Tennessee",Industrials,Air Freight & Logistics,1971
+"BlackRock, Inc.",0.227,BlackRock,BLK,1988,"New York City, New York",Financials,Asset Management & Custody Banks,1988
+General Motors Co.,0.226,General Motors,GM,1908,"Detroit, Michigan",Consumer Discretionary,Automobile Manufacturers,1908
+"National-Oilwell Varco, Inc.",0.223,National Oilwell Varco,NOV,1841,"Houston, Texas",Energy,Oil & Gas Equipment & Services,1841
+Precision Castparts Corp.,0.222,Precision Castparts,PCP,1953.0,"Portland, Oregon",Industrials,Industrial Conglomerates,1953
+"Thermo Fisher Scientific, Inc.",0.221,Thermo Fisher Scientific,TMO,2006 (1902),"Waltham, Massachusetts",Health Care,Life Sciences Tools & Services,1902
+LyondellBasell Industries NV (Class A),0.219,Lyondell Basell,LYB,2007,"Rotterdam, Netherlands",Materials,Specialty Chemicals,2007
+Eaton Corp. PLC,0.217,Eaton,ETN,1911,"Dublin, Ireland",Industrials,Electrical Components & Equipment,1911
+"Yum! Brands, Inc.",0.214,Yum Brands,YUM,1997,"Louisville, Kentucky",Consumer Discretionary,Restaurants,1997
+"The Travelers Cos., Inc.",0.213,Travelers,TRV,1853,"New York City, New York",Financials,Property & Casualty Insurance,1853
+"Time Warner Cable, Inc.",0.213,Warner Bros Discovery,WBD,2022 (Warner Bros. 1923),"New York City, New York",Communication Services,Broadcasting,1923
+"ACE, Ltd.",0.212,ACE,ACE,1985.0,"Zurich, Switzerland",Financials,Property & Casualty Insurance,1985
+"Illinois Tool Works, Inc.",0.211,Illinois Tool Works,ITW,1912,"Glenview, Illinois",Industrials,Industrial Machinery & Supplies & Components,1912
+"Yahoo!, Inc.",0.211,Yahoo,YHOO,1994.0,"Sunnyvale, California",Information Technology,Internet Software & Services,1994
+Deere & Co.,0.208,Deere,DE,1837,"Moline, Illinois",Industrials,Agricultural & Farm Machinery,1837
+"Kraft Foods Group, Inc.",0.208,Kraft Heinz,KHC,2015 (1869),"Chicago, Illinois; Pittsburgh, Pennsylvania",Consumer Staples,Packaged Foods & Meats,1869
+CBS Corp. (Class B),0.207,Paramount Skydance,PSKY,2025 (Paramount Pictures 1912),"Los Angeles, California",Communication Services,Movies & Entertainment,1912
+"General Mills, Inc.",0.206,General Mills,GIS,1856,"Golden Valley, Minnesota",Consumer Staples,Packaged Foods & Meats,1856
+DIRECTV,0.204,DIRECTV,DTV,1990.0,"El Segundo, California",Consumer Discretionary,Broadcasting & Cable TV,1990
+McKesson Corp.,0.196,Mckesson HBOC,MCK,1833,"Irving, Texas",Health Care,Health Care Distributors,1833
+State Street Corp.(c),0.196,State Street,STT,1792,"Boston, Massachusetts",Financials,Asset Management & Custody Banks,1792
+American Tower Corp.,0.196,American Tower,AMT,1995,"Boston, Massachusetts",Real Estate,Telecom Tower REITs,1995
+General Dynamics Corp.,0.194,General Dynamics,GD,1899,"Reston, Virginia",Industrials,Aerospace & Defense,1899
+"AFLAC, Inc.",0.193,Aflac,AFL,1955,"Columbus, Georgia",Financials,Life & Health Insurance,1955
+"Salesforce.com, Inc.",0.19,Salesforce,CRM,1999,"San Francisco, California",Information Technology,Application Software,1999
+"Johnson Controls, Inc.",0.19,Johnson Controls,JCI,1885,"Cork, Ireland",Industrials,Building Products,1885
+Covidien PLC,0.187,Covidien,COV,2007.0,"Dublin, Ireland",Health Care,Health Care Equipment & Services,2007
+"Ecolab, Inc.",0.179,Ecolab,ECL,1923,"Saint Paul, Minnesota",Materials,Specialty Chemicals,1923
+"Allergan, Inc.",0.179,Allergan,AGN,1983,"Dublin, Ireland",Health Care,Pharmaceuticals,1983
+CSX Corp.,0.175,CSX,CSX,1980,"Jacksonville, Florida",Industrials,Rail Transportation,1980
+Pioneer Natural Resources Co.,0.175,Pioneer Natural Resources,PXD,1997,"Irving, Texas",Energy,Oil & Gas Exploration & Production,1997
+"WellPoint, Inc.",0.169,Wellpoint Health Networks,WLP,1944.0,"Indianapolis, Indiana",Health Care,Managed Health Care,1944
+Exelon Corp.,0.169,Exelon,EXC,2000,"Chicago, Illinois",Utilities,Electric Utilities,2000
+"Actavis, Inc.",0.167,Actavis,ACT,1983.0,"Dublin, Ireland",Health Care,Pharmaceuticals,1983
+Raytheon Co.,0.167,Raytheon,RTX,1922,"Waltham, Massachusetts",Industrials,Aerospace & Defense,1922
+Cognizant Technology Solutions Corp. (Class A),0.165,Cognizant,CTSH,1994,"Teaneck, New Jersey",Information Technology,IT Consulting & Other Services,1994
+"The Williams Cos., Inc.",0.165,Williams,WMB,1908,"Tulsa, Oklahoma",Energy,Oil & Gas Storage & Transportation,1908
+Marathon Oil Corp.,0.165,Marathon,MPC,2009 (1887),"Findlay, Ohio",Energy,Oil & Gas Refining & Marketing,1887
+Discover Financial Services,0.164,Discover Financial,DFS,1985,"Riverwoods, Illinois",Financials,Consumer Finance,1985
+The Charles Schwab Corp.,0.163,Charles Schwab,SCHW,1971,"Westlake, Texas",Financials,Investment Banking & Brokerage,1971
+"Regeneron Pharmaceuticals, Inc.",0.163,Regeneron Pharmaceuticals,REGN,1988,"Tarrytown, New York",Health Care,Biotechnology,1988
+Norfolk Southern Corp.,0.163,Norfolk Southern,NSC,1881/1894 (1980),"Atlanta, Georgia",Industrials,Rail Transportation,1881
+"Adobe Systems, Inc.",0.162,Adobe,ADBE,1982,"San Jose, California",Information Technology,Application Software,1982
+Archer-Daniels-Midland Co.,0.162,Archer Daniels Midland,ADM,1902,"Chicago, Illinois",Consumer Staples,Agricultural Products & Services,1902
+"Noble Energy, Inc.",0.16,Noble Energy,NBL,1932.0,"Houston, Texas",Energy,Oil & Gas Exploration & Production,1932
+"Kinder Morgan, Inc.",0.16,Kinder Morgan,KMI,1997,"Houston, Texas",Energy,Oil & Gas Storage & Transportation,1997
+"Marsh & McLennan Cos., Inc.",0.16,Marsh McLennan,MRSH,1905,"New York City, New York",Financials,Insurance Brokers,1905
+"Aetna, Inc.",0.159,Aetna,AET,1853.0,"Hartford, Connecticut",Health Care,Managed Health Care,1853
+"PPG Industries, Inc.",0.159,PPG Industries,PPG,1883,"Pittsburgh, Pennsylvania",Materials,Specialty Chemicals,1883
+The Allstate Corp.,0.158,Allstate,ALL,1931,"Northbrook, Illinois",Financials,Property & Casualty Insurance,1931
+BB&T Corp.,0.158,BBT,BBT,1872.0,"Winston-Salem, North Carolina",Financials,Regional Banks,1872
+"Cummins, Inc.",0.156,Cummins,CMI,1919,"Columbus, Indiana",Industrials,Construction Machinery & Heavy Transportation Equipment,1919
+"CME Group, Inc.",0.155,CME,CME,1848,"Chicago, Illinois",Financials,Financial Exchanges & Data,1848
+"Public Storage, Inc.",0.155,Public Storage,PSA,1972,"Glendale, California",Real Estate,Self-Storage REITs,1972
+Aon PLC,0.155,Aon,AON,1982 (1919),"London, United Kingdom",Financials,Insurance Brokers,1919
+Chubb Corp.,0.153,Chubb,CB,1985,"Zurich, Switzerland",Financials,Property & Casualty Insurance,1985
+Spectra Energy Corp.,0.152,Spectra Energy,SE,2007.0,"Houston, Texas",Energy,Oil & Gas Refining & Marketing & Transportation,2007
+"Alexion Pharmaceuticals, Inc.",0.151,Alexion Pharmaceuticals,ALXN,1992,"Boston, Massachusetts",Health Care,Biotechnology,1992
+Hess Corp.,0.149,Hess,HES,1919,"New York City, New York",Energy,Integrated Oil & Gas,1919
+"Air Products & Chemicals, Inc.",0.148,Air Products,APD,1940,"Allentown, Pennsylvania",Materials,Industrial Gases,1940
+Devon Energy Corp.,0.147,Devon Energy,DVN,1971,"Oklahoma City, Oklahoma",Energy,Oil & Gas Exploration & Production,1971
+Northrop Grumman Corp.,0.147,Northrop Grumman,NOC,"1994 (Northrop 1939, Grumman 1930)","West Falls Church, Virginia[3]",Industrials,Aerospace & Defense,1930
+CIGNA Corp.,0.147,Cigna,CI,1982,"Bloomfield, Connecticut",Health Care,Health Care Services,1982
+"Whole Foods Market, Inc.",0.146,Whole Foods Market,WFM,1980.0,"Austin, Texas",Consumer Staples,Food Retail,1980
+"TE Connectivity, Ltd.",0.145,TE Connectivity,TEL,2007,"Galway, Ireland",Information Technology,Electronic Manufacturing Services,2007
+"Baker Hughes, Inc.",0.145,Baker Hughes,BKR,2017,"Houston, Texas",Energy,Oil & Gas Equipment & Services,2017
+"Corning, Inc.",0.143,Corning,GLW,1851,"Corning, New York",Information Technology,Electronic Components,1851
+Crown Castle International Corp.,0.143,Crown Castle,CCI,1994,"Houston, Texas",Real Estate,Telecom Tower REITs,1994
+"Applied Materials, Inc.",0.141,Applied Materials,AMAT,1967,"Santa Clara, California",Information Technology,Semiconductor Materials & Equipment,1967
+"American Electric Power Co., Inc.",0.141,American Electric Power,AEP,1906,"Columbus, Ohio",Utilities,Electric Utilities,1906
+The Kroger Co.,0.14,Kroger,KR,1883,"Cincinnati, Ohio",Consumer Staples,Food Retail,1883
+"Franklin Resources, Inc.",0.137,Franklin Resources,BEN,1947,"San Mateo, California",Financials,Asset Management & Custody Banks,1947
+"Delta Air Lines, Inc.",0.135,Delta Air Lines,DAL,1929,"Atlanta, Georgia",Industrials,Passenger Airlines,1929
+"Dell, Inc.",0.135,Dell,DELL,2016,"Round Rock, Texas",Information Technology,"Technology Hardware, Storage & Peripherals",2016
+Marathon Petroleum Corp.,0.135,Marathon,MPC,2009 (1887),"Findlay, Ohio",Energy,Oil & Gas Refining & Marketing,1887
+Stryker Corp.,0.133,Stryker,SYK,1941,"Kalamazoo, Michigan",Health Care,Health Care Equipment,1941
+International Paper Co.,0.133,International Paper,IP,1898,"Memphis, Tennessee",Materials,Paper & Plastic Packaging Products & Materials,1898
+"Intuit, Inc.",0.132,Intuit,INTU,1983,"Mountain View, California",Information Technology,Application Software,1983
+"PACCAR, Inc.",0.131,Paccar,PCAR,1905,"Bellevue, Washington",Industrials,Construction Machinery & Heavy Transportation Equipment,1905
+"Discovery Communications, Inc. (Class A)",0.13,Warner Bros Discovery,WBD,2022 (Warner Bros. 1923),"New York City, New York",Communication Services,Broadcasting,1923
+"Becton, Dickinson & Co.",0.129,Becton Dickinson,BDX,1897,"Franklin Lakes, New Jersey",Health Care,Health Care Equipment,1897
+Sempra Energy,0.129,Sempra,SRE,1998,"San Diego, California",Utilities,Multi-Utilities,1998
+PPL Corp.,0.128,PPL,PPL,1920,"Allentown, Pennsylvania",Utilities,Electric Utilities,1920
+"CenturyLink, Inc.",0.127,Lumen Technologies,LUMN,1983 (1877),"Monroe, Louisiana",Communication Services,Alternative Carriers,1877
+Sysco Corp.,0.126,Sysco,SYY,1969,"Houston, Texas",Consumer Staples,Food Distributors,1969
+Valero Energy Corp.,0.126,Valero Energy,VLO,1980,"San Antonio, Texas",Energy,Oil & Gas Refining & Marketing,1980
+"ProLogis, Inc.",0.125,Prologis,PLD,1983,"San Francisco, California",Real Estate,Industrial REITs,1983
+"T. Rowe Price Group, Inc.",0.124,T Rowe Price,TROW,1937,"Baltimore, Maryland",Financials,Asset Management & Custody Banks,1937
+"HCP, Inc.",0.124,HCP,HCP,1985.0,"Long Beach, California",Real Estate,Health Care REITs,1985
+"The McGraw-Hill Cos., Inc.",0.122,Mc Graw Hill,MHFI,1888.0,"New York, New York",Financials,Diversified Financial Services,1888
+"Netflix, Inc.",0.122,Netflix,NFLX,1997,"Los Gatos, California",Communication Services,Movies & Entertainment,1997
+"Waste Management, Inc.",0.121,Waste Management,WM,1968,"Houston, Texas",Industrials,Environmental & Facilities Services,1968
+PG&E Corp.,0.121,PGE,PCG,1905,"Oakland, California",Utilities,Multi-Utilities,1905
+"Ameriprise Financial, Inc.",0.121,Ameriprise Financial,AMP,1894,"Minneapolis, Minnesota",Financials,Asset Management & Custody Banks,1894
+"Ventas, Inc.",0.12,Ventas,VTR,1998,"Chicago, Illinois",Real Estate,Health Care REITs,1998
+"Micron Technology, Inc.",0.12,Micron Technology,MU,1978,"Boise, Idaho",Information Technology,Semiconductors,1978
+Equity Residential,0.12,EQR,EQR,1969,"Chicago, Illinois",Real Estate,Multi-Family Residential REITs,1969
+"The Estee Lauder Cos., Inc.(Class A)",0.119,Estee Lauder,EL,1946,"New York City, New York",Consumer Staples,Personal Care Products,1946
+"Cardinal Health, Inc.",0.119,Cardinal Health,CAH,1971,"Dublin, Ohio",Health Care,Health Care Distributors,1971
+"Health Care REIT, Inc.",0.118,Health Care,HCN,1970.0,"Toledo, Ohio[5]",Financials,REITs,1970
+Ingersoll-Rand PLC,0.118,Ingersoll Rand,IR,1859,"Davidson, North Carolina",Industrials,Industrial Machinery & Supplies & Components,1859
+"Vertex Pharmaceuticals, Inc.",0.117,Vertex Pharmaceuticals,VRTX,1989,"Boston, Massachusetts",Health Care,Biotechnology,1989
+V.F. Corp.,0.116,VF,VFC,1899,"Denver, Colorado",Consumer Discretionary,"Apparel, Accessories & Luxury Goods",1899
+"SunTrust Banks, Inc.",0.116,Sun Trust Banks,STI,1891.0,"Atlanta, Georgia",Financials,Regional Banks,1891
+Symantec Corp.,0.115,Symantec,SYMC,1982.0,"Mountain View, California",Information Technology,Application Software,1982
+Dollar General Corp.,0.114,Dollar General,DG,1939,"Goodlettsville, Tennessee",Consumer Staples,Consumer Staples Merchandise Retail,1939
+"Agilent Technologies, Inc.",0.113,Agilent Technologies,A,1999,"Santa Clara, California",Health Care,Life Sciences Tools & Services,1999
+"Lorillard, Inc.",0.113,Lorillard,LO,1760.0,"Greensboro, North Carolina",Consumer Staples,Tobacco,1760
+"Bed Bath & Beyond, Inc.",0.113,Bed Bath Beyond,BBBY,1971.0,"Union, New Jersey",Consumer Discretionary,Specialty Stores,1971
+Weyerhaeuser Co.,0.112,Weyerhaeuser,WY,1900,"Seattle, Washington",Real Estate,Timber REITs,1900
+"Public Service Enterprise Group, Inc.",0.111,Public Service Enterprise,PEG,1903,"Newark, New Jersey",Utilities,Electric Utilities,1903
+"Macy’s, Inc.",0.111,Macys,M,1929,"Cincinnati, Ohio",Consumer Discretionary,Department Stores,1929
+"Omnicom Group, Inc.",0.111,Omnicom,OMC,1986,"New York City, New York",Communication Services,Advertising,1986
+Delphi Automotive PLC,0.11,Delphi,DLPH,1994.0,"Gillingham, Kent, United Kingdom",Consumer Discretionary,Auto Parts & Equipment,1994
+"Tyco International, Ltd.",0.108,Tyco International,TYC,1960.0,"Schaffhausen, Switzerland",Industrials,Industrial Conglomerates,1960
+"W.W. Grainger, Inc.",0.108,WW Grainger,GWW,1927,"Lake Forest, Illinois",Industrials,Industrial Machinery & Supplies & Components,1927
+"Boston Properties, Inc.",0.108,Boston Properties,BXP,1970,"Boston, Massachusetts",Real Estate,Office REITs,1970
+Parker-Hannifin Corp.,0.108,Parker Hannifin,PH,1917,"Cleveland, Ohio",Industrials,Industrial Machinery & Supplies & Components,1917
+"Consolidated Edison, Inc.",0.107,Consolidated Edison,ED,1823,"New York City, New York",Utilities,Multi-Utilities,1823
+Fifth Third Bancorp,0.107,Fifth Third Bancorp,FITB,1858,"Cincinnati, Ohio",Financials,Regional Banks,1858
+Sherwin-Williams Co.,0.106,Sherwin Williams,SHW,1866,"Cleveland, Ohio",Materials,Specialty Chemicals,1866
+Boston Scientific Corp.,0.106,Boston Scientific,BSX,1979,"Marlborough, Massachusetts",Health Care,Health Care Equipment,1979
+"Zoetis, Inc.",0.106,Zoetis,ZTS,1952,"Parsippany, New Jersey",Health Care,Pharmaceuticals,1952
+"Ross Stores, Inc.",0.105,Ross Stores,ROST,1982,"Dublin, California",Consumer Discretionary,Apparel Retail,1982
+Cabot Oil & Gas Corp.,0.105,Cabot Oil Gas,COG,1989,"Houston, Texas",Energy,Oil & Gas Exploration & Production,1989
+"Reynolds American, Inc.",0.105,Reynolds American,RAI,2004.0,"Winston-Salem, North Carolina",Consumer Staples,Tobacco,2004
+Dover Corp.,0.104,Dover,DOV,1955,"Downers Grove, Illinois",Industrials,Industrial Machinery & Supplies & Components,1955
+Nucor Corp.,0.104,Nucor,NUE,1940,"Charlotte, North Carolina",Materials,Steel,1940
+"St. Jude Medical, Inc.",0.103,St Jude Medical,STJ,1976.0,"Little Canada, Minnesota",Health Care,Health Care Equipment,1976
+"AvalonBay Communities, Inc.",0.103,Avalon Bay Communities,AVB,1978,"Arlington, Virginia",Real Estate,Multi-Family Residential REITs,1978
+Cerner Corp.,0.102,Cerner,CERN,1979,"North Kansas City, Missouri",Health Care,Health Care Technology,1979
+"Autozone, Inc.",0.102,Autozone,AZO,1979,"Memphis, Tennessee",Consumer Discretionary,Automotive Retail,1979
+"Coach, Inc.",0.102,Coach,COH,1941.0,"New York, New York",Consumer Discretionary,"Apparel, Accessories & Luxury Goods",1941
+FirstEnergy Corp.,0.101,First Energy,FE,1997,"Akron, Ohio",Utilities,Electric Utilities,1997
+The Progressive Corp.,0.101,Progressive,PGR,1937,"Mayfield Village, Ohio",Financials,Property & Casualty Insurance,1937
+"Intuitive Surgical, Inc.",0.101,Intuitive Surgical,ISRG,1995,"Sunnyvale, California",Health Care,Health Care Equipment,1995
+Mead Johnson Nutrition Co.,0.1,Mead Johnson Nutrition,MJN,1905.0,"Glenview, Illinois",Consumer Staples,Packaged Foods & Meats,1905
+Edison International,0.1,Edison,EIX,1886,"Rosemead, California",Utilities,Electric Utilities,1886
+"Rockwell Automation, Inc.",0.1,Rockwell Automation,ROK,1903,"Milwaukee, Wisconsin",Industrials,Electrical Components & Equipment,1903
+Kellogg Co.,0.099,Kellanova,K,1906,"Chicago, Illinois",Consumer Staples,Packaged Foods & Meats,1906
+"Humana, Inc.",0.098,Humana,HUM,1961,"Louisville, Kentucky",Health Care,Managed Health Care,1961
+"L Brands, Inc.",0.098,Bath Body Works,BBWI,1963,"Columbus, Ohio",Consumer Discretionary,Specialty Stores,1963
+"Stanley Black & Decker, Inc.",0.098,Stanley Black Decker,SWK,1843,"New Britain, Connecticut",Industrials,Industrial Machinery & Supplies & Components,1843
+The Mosaic Co.,0.098,Mosaic,MOS,2004 (1865 / 1909),"Tampa, Florida",Materials,Fertilizers & Agricultural Chemicals,1865
+Vornado Realty Trust,0.098,Vornado Realty Trust,VNO,1982,"New York City, New York",Real Estate,Office REITs,1982
+M & T Bank Corp.,0.097,MT Bank,MTB,1856,"Buffalo, New York",Financials,Regional Banks,1856
+"Mylan, Inc.",0.097,Mylan,MYL,1961,"Amsterdam, Netherlands",Health Care,Pharmaceuticals,1961
+"NetApp, Inc.",0.097,Net App,NTAP,1992,"San Jose, California",Information Technology,"Technology Hardware, Storage & Peripherals",1992
+"Harley-Davidson, Inc.",0.097,Harley Davidson,HOG,1903,"Milwaukee, Wisconsin",Consumer Discretionary,Motorcycle Manufacturers,1903
+"Analog Devices, Inc.",0.097,Analog Devices,ADI,1965,"Wilmington, Massachusetts",Information Technology,Semiconductors,1965
+Carnival Corp.,0.097,Carnival,CCL,1972,"Miami, Florida",Consumer Discretionary,"Hotels, Resorts & Cruise Lines",1972
+SanDisk Corp.,0.097,San Disk,SNDK,1988,"Milpitas, California",Information Technology,"Technology Hardware, Storage & Peripherals",1988
+Cameron International Corp.,0.096,Cameron,CAM,1833.0,"Houston, Texas",Energy,Oil & Gas Equipment & Services,1833
+Loews Corp.,0.096,Loews,L,1959,"New York City, New York",Financials,Multi-line Insurance,1959
+"Mattel, Inc.",0.096,Mattel,MAT,1945.0,"El Segundo, California",Consumer Discretionary,Leisure Products,1945
+Broadcom Corp. (Class A),0.096,Broadcom,AVGO,1961,"Palo Alto, California",Information Technology,Semiconductors,1961
+"Hartford Financial Services Group, Inc.",0.095,Hartford,HIG,1810,"Hartford, Connecticut",Financials,Property & Casualty Insurance,1810
+"O’Reilly Automotive, Inc.",0.095,O Reilly Automotive,ORLY,1957,"Springfield, Missouri",Consumer Discretionary,Automotive Retail,1957
+"Invesco, Ltd.",0.095,Invesco,IVZ,1935,"Atlanta, Georgia",Financials,Asset Management & Custody Banks,1935
+"Motorola Solutions, Inc.",0.094,Motorola,MSI,1928 (2011),"Chicago, Illinois",Information Technology,Communications Equipment,1928
+AmerisourceBergen Corp.,0.094,Amerisource Bergen,ABC,1985,"Chesterbrook, Pennsylvania",Health Care,Health Care Distributors,1985
+Newmont Mining Corp.,0.093,Newmont Goldcorp,NEM,1921,"Denver, Colorado",Materials,Gold,1921
+"Zimmer Holdings, Inc.",0.093,Zimmer Biomet,ZBH,1927,"Warsaw, Indiana",Health Care,Health Care Equipment,1927
+The Hershey Co.,0.093,Hersheys,HSY,1894,"Hershey, Pennsylvania",Consumer Staples,Packaged Foods & Meats,1894
+"Xcel Energy, Inc.",0.092,Xcel Energy,XEL,1909,"Minneapolis, Minnesota",Utilities,Multi-Utilities,1909
+Moody’s Corp.,0.091,Moodys,MCO,1909,"New York City, New York",Financials,Financial Exchanges & Data,1909
+Seagate Technology PLC,0.091,Seagate Technology,STX,1979,"Dublin, Ireland",Information Technology,"Technology Hardware, Storage & Peripherals",1979
+"Fidelity National Information Services, Inc.",0.091,FIS,FIS,1968,"Jacksonville, Florida",Financials,Transaction & Payment Processing Services,1968
+Fastenal Co.,0.09,Fastenal,FAST,1967,"Winona, Minnesota",Industrials,Trading Companies & Distributors,1967
+Western Digital Corp.,0.089,Western Digital,WDC,1970,"San Jose, California",Information Technology,"Technology Hardware, Storage & Peripherals",1970
+EQT Corp.,0.089,EQT,EQT,1888,"Pittsburgh, Pennsylvania",Energy,Oil & Gas Exploration & Production,1888
+"Chipotle Mexican Grill, Inc.",0.089,Chipotle Mexican Grill,CMG,1993,"Newport Beach, California",Consumer Discretionary,Restaurants,1993
+"Fiserv, Inc.",0.088,Fiserv,FISV,1984,"Brookfield, Wisconsin",Financials,Transaction & Payment Processing Services,1984
+"IntercontinentalExchange, Inc.",0.088,Intercontinental Exchange,ICE,2000,"Atlanta, Georgia",Financials,Financial Exchanges & Data,2000
+"Host Hotels & Resorts, Inc.",0.088,Host Hotels Resorts,HST,1993,"Bethesda, Maryland",Real Estate,Hotel & Resort REITs,1993
+"FMC Technologies, Inc.",0.088,FMC Technologies,FTI,2000.0,"Houston, Texas",Energy,Oil & Gas Equipment & Services,2000
+"Citrix Systems, Inc.",0.088,Citrix,CTXS,1989,"Fort Lauderdale, Florida",Information Technology,Application Software,1989
+Chesapeake Energy Corp.,0.088,Chesapeake Energy,CHK,1989.0,"Oklahoma City, Oklahoma",Energy,Oil & Gas Exploration & Production,1989
+"Roper Industries, Inc.",0.088,Roper Technologies,ROP,1981,"Sarasota, Florida",Information Technology,Electronic Equipment & Instruments,1981
+"Paychex, Inc.",0.087,Paychex,PAYX,1971,"Penfield, New York",Industrials,Human Resource & Employment Services,1971
+Regions Financial Corp.,0.087,Regions Financial,RF,1971,"Birmingham, Alabama",Financials,Regional Banks,1971
+"Dollar Tree, Inc.",0.087,Dollar Tree,DLTR,1986,"Chesapeake, Virginia",Consumer Staples,Consumer Staples Merchandise Retail,1986
+"Pentair, Ltd.",0.086,Pentair,PNR,1966,"Worsley, United Kingdom",Industrials,Industrial Machinery & Supplies & Components,1966
+Northeast Utilities,0.086,Northeast Utilities,NU,1966.0,"Berlin, Connecticut",Utilities,Multi-Utilities & Unregulated Power,1966
+"Starwood Hotels & Resorts Worldwide, Inc.",0.086,Starwood Hotels,HOT,1969.0,"White Plains, New York",Consumer Discretionary,"Hotels, Resorts & Cruise Lines",1969
+Life Technologies Corp.,0.086,Life Technologies,LIFE,1987.0,"Carlsbad, California",Health Care,Biotechnology,1987
+Southwestern Energy Co.,0.085,Southwestern Energy,SWN,1929.0,"Houston, Texas[6]",Energy,Oil & Gas Exploration & Production,1929
+"ConAgra Foods, Inc.",0.084,ConAgra,CAG,1919,"Chicago, Illinois",Consumer Staples,Packaged Foods & Meats,1919
+"Wynn Resorts, Ltd.",0.084,Wynn Resorts,WYNN,2002,"Paradise, Nevada",Consumer Discretionary,Casinos & Gaming,2002
+Genuine Parts Co.,0.084,Genuine Parts,GPC,1925,"Atlanta, Georgia",Consumer Discretionary,Distributors,1925
+Ensco PLC (Class A),0.084,ENSCO,ESV,1987.0,"London, United Kingdom",Energy,Oil & Gas Drilling,1987
+"Xilinx, Inc.",0.082,Xilinx,XLNX,1984,"San Jose, California",Information Technology,Semiconductors,1984
+Amphenol Corp. (Class A),0.082,Amphenol,APH,1932,"Wallingford, Connecticut",Information Technology,Electronic Components,1932
+Range Resources Corp.,0.082,Range Resources,RRC,1976.0,"Fort Worth, Texas",Energy,Oil & Gas Exploration & Production,1976
+Northern Trust Corp.,0.082,Northern Trust,NTRS,1889,"Chicago, Illinois",Financials,Asset Management & Custody Banks,1889
+"CF Industries Holdings, Inc.",0.081,CF,CF,1946,"Deerfield, Illinois",Materials,Fertilizers & Agricultural Chemicals,1946
+Eastman Chemical Co.,0.081,Eastman Kodak,EMN,1920,"Kingsport, Tennessee",Materials,Specialty Chemicals,1920
+Kansas City Southern,0.08,Kansas City Southern,KSU,1887,"Kansas City, Missouri",Industrials,Railroads,1887
+Xerox Corp.,0.08,Xerox,XRX,1906,"Norwalk, Connecticut",Information Technology,"Technology Hardware, Storage & Peripherals",1906
+Altera Corp.,0.079,Altera,ALTR,1983.0,"San Jose, California",Information Technology,Semiconductors,1983
+"Principal Financial Group, Inc.",0.079,Principal Financial,PFG,1879,"Des Moines, Iowa",Financials,Life & Health Insurance,1879
+"BorgWarner, Inc.",0.078,Borg Warner,BWA,1880,"Auburn Hills, Michigan",Consumer Discretionary,Automotive Parts & Equipment,1880
+Perrigo Co.,0.078,Perrigo,PRGO,2013 (1887),"Dublin, Ireland",Health Care,Pharmaceuticals,1887
+Fluor Corp.,0.077,Fluor,FLR,1912.0,"Irving, Texas",Industrials,Construction & Engineering,1912
+Whirlpool Corp.,0.077,Whirlpool,WHR,1911,"Benton Harbor, Michigan",Consumer Discretionary,Household Appliances,1911
+DTE Energy Co.,0.077,DTE Energy,DTE,1995,"Detroit, Michigan",Utilities,Multi-Utilities,1995
+Lincoln National Corp.,0.076,Lincoln National,LNC,1905,"Radnor, Pennsylvania",Financials,Multi-line Insurance,1905
+The JM Smucker Co.,0.075,JM Smucker,SJM,1897,"Orrville, Ohio",Consumer Staples,Packaged Foods & Meats,1897
+Entergy Corp.,0.075,Entergy,ETR,1913,"New Orleans, Louisiana",Utilities,Electric Utilities,1913
+"AMETEK, Inc.",0.074,AMETEK,AME,1930,"Berwyn, Pennsylvania",Industrials,Electrical Components & Equipment,1930
+"The Gap, Inc.",0.074,Gap,GPS,1969,"San Francisco, California",Consumer Discretionary,Apparel Retail,1969
+Brown-Forman Corp.(Class B),0.074,Brown Forman,BF.B,1870,"Louisville, Kentucky",Consumer Staples,Distillers & Vintners,1870
+"CarMax, Inc.",0.074,Car Max,KMX,1993,"Richmond, Virginia",Consumer Discretionary,Automotive Retail,1993
+"Oneok, Inc.",0.073,Oneok,OKE,1906,"Tulsa, Oklahoma",Energy,Oil & Gas Storage & Transportation,1906
+SLM Corp.,0.073,SLM,SLM,1972.0,"Newark, Delaware",Financials,Diversified Financial Services,1972
+Clorox Co.,0.071,Clorox,CLX,1913,"Oakland, California",Consumer Staples,Household Products,1913
+Murphy Oil Corp.,0.071,Murphy Oil,MUR,1921.0,"El Dorado, Arkansas",Energy,Integrated Oil & Gas,1921
+The Western Union Co.,0.071,Western Union,WU,1851,"Englewood, Colorado",Information Technology,Data Processing & Outsourced Services,1851
+Southwest Airlines Co.,0.071,Southwest Airlines,LUV,1967,"Dallas, Texas",Industrials,Passenger Airlines,1967
+Kohl’s Corp.,0.07,Kohls,KSS,1962,"Menomonee Falls, Wisconsin",Consumer Discretionary,General Merchandise Stores,1962
+KeyCorp,0.07,Keycorp,KEY,1825,"Cleveland, Ohio",Financials,Regional Banks,1825
+"Beam, Inc.",0.069,Beam,BEAM,1795.0,"Deerfield, Illinois",Consumer Staples,Distillers & Vintners,1795
+Sigma-Aldrich Corp.,0.068,Sigma Aldrich,SIAL,1975.0,"St. Louis, Missouri",Materials,Diversified Chemicals,1975
+"CenterPoint Energy, Inc.",0.068,Center Point Energy,CNP,1882,"Houston, Texas",Utilities,Multi-Utilities,1882
+"Juniper Networks, Inc.",0.068,Juniper Networks,JNPR,1996,"Sunnyvale, California",Information Technology,Communications Equipment,1996
+NYSE Euronext,0.068,NYSE,NYX,1792.0,"New York, New York",Financials,Financial Exchanges & Data,1792
+KLA-Tencor Corp.,0.067,KLA,KLAC,1975/1977 (1997),"Milpitas, California",Information Technology,Semiconductor Materials & Equipment,1975
+"Best Buy Co., Inc.",0.067,Best Buy,BBY,1966,"Richfield, Minnesota",Consumer Discretionary,Computer & Electronics Retail,1966
+"DaVita, Inc.",0.067,Da Vita,DVA,1979,"Denver, Colorado",Health Care,Health Care Services,1979
+"Coca-Cola Enterprises, Inc.",0.067,Coca Cola Enterprises,CCE,1986.0,"Atlanta, Georgia",Consumer Staples,Soft Drinks,1986
+Ralph Lauren Corp.,0.067,Polo Ralph Lauren,RL,1967,"New York City, New York",Consumer Discretionary,"Apparel, Accessories & Luxury Goods",1967
+"Forest Laboratories, Inc.",0.067,Forest Laboratories,FRX,1954.0,"New York, New York",Health Care,Pharmaceuticals,1954
+"Stericycle, Inc.",0.066,Stericycle,SRCL,1989.0,"Lake Forest, Illinois",Industrials,Environmental & Facilities Services,1989
+"CA, Inc.",0.066,CA,CA,1976.0,"Islandia, New York",Information Technology,Systems Software,1976
+"Staples, Inc.",0.066,Staples,SPLS,1986.0,"Framingham, Massachusetts",Consumer Discretionary,Specialty Stores,1986
+FMC Corp.,0.066,FMC,FMC,1883,"Philadelphia, Pennsylvania",Materials,Fertilizers & Agricultural Chemicals,1883
+"NiSource, Inc.",0.064,Ni Source,NI,1912,"Merrillville, Indiana",Utilities,Multi-Utilities,1912
+PVH Corp.,0.064,PVH,PVH,1881,"New York City, New York",Consumer Discretionary,"Apparel, Accessories & Luxury Goods",1881
+"Marriott International, Inc.(Class A)",0.064,Marriott,MAR,1927,"Bethesda, Maryland",Consumer Discretionary,"Hotels, Resorts & Cruise Lines",1927
+"C.H. Robinson Worldwide, Inc.",0.064,CH Robinson,CHRW,1905,"Eden Prairie, Minnesota",Industrials,Air Freight & Logistics,1905
+"Constellation Brands, Inc.(Class A)",0.064,Constellation Brands,STZ,1945,"Rochester, New York",Consumer Staples,Distillers & Vintners,1945
+Noble Corp.,0.064,Noble Corp,NE,1921.0,"Geneva, Switzerland",Energy,Oil & Gas Drilling,1921
+"Quest Diagnostics, Inc.",0.063,Quest Diagnostics,DGX,1967,"Secaucus, New Jersey",Health Care,Health Care Services,1967
+Linear Technology Corp.,0.062,Linear Technology,LLTC,1981.0,"Milpitas, California",Information Technology,Semiconductors,1981
+"Rockwell Collins, Inc.",0.062,Rockwell Collins,COL,1933.0,"Cedar Rapids, Iowa",Industrials,Aerospace & Defense,1933
+"Autodesk, Inc.",0.062,Autodesk,ADSK,1982,"San Francisco, California",Information Technology,Application Software,1982
+Laboratory Corp. of America Holdings,0.062,Laboratory of America,LH,1978,"Burlington, North Carolina",Health Care,Health Care Services,1978
+Wisconsin Energy Corp.,0.061,Wisconsin Energy,WEC,1896.0,"Milwaukee, Wisconsin",Utilities,Electric Utilities,1896
+Teradata Corp.,0.061,Teradata,TDC,1979.0,"Miamisburg, Ohio",Information Technology,Application Software,1979
+"Akamai Technologies, Inc.",0.061,Akamai Technologies,AKAM,1998,"Cambridge, Massachusetts",Information Technology,Internet Services & Infrastructure,1998
+"C.R. Bard, Inc.",0.061,CR Bard,BCR,1907,"Murray Hill, New Jersey",Health Care,Health Care Equipment,1907
+"Dr. Pepper Snapple Group, Inc.",0.061,Keurig Dr Pepper,KDP,1981,"Burlington, Massachusetts",Consumer Staples,Soft Drinks & Non-alcoholic Beverages,1981
+Waters Corp.,0.061,Waters,WAT,1958,"Milford, Massachusetts",Health Care,Life Sciences Tools & Services,1958
+"Republic Services, Inc.",0.061,Republic Services,RSG,1998 (1981),"Phoenix, Arizona",Industrials,Environmental & Facilities Services,1981
+"Expeditors International of Washington, Inc.",0.061,Expeditors,EXPD,1979,"Seattle, Washington",Industrials,Air Freight & Logistics,1979
+XL Group PLC,0.061,XL,XL,1986.0,"Hamilton, Bermuda",Financials,Property & Casualty Insurance,1986
+Flowserve Corp.,0.06,Flowserve,FLS,1997,"Irving, Texas",Industrials,Industrial Machinery,1997
+NVIDIA Corp.,0.06,NVIDIA,NVDA,1993,"Santa Clara, California",Information Technology,Semiconductors,1993
+"Red Hat, Inc.",0.059,Red Hat,RHT,1993.0,"Raleigh, North Carolina",Information Technology,Systems Software,1993
+"Avon Products, Inc.",0.059,Avon Products,AVP,1886.0,"New York, New York",Consumer Staples,Personal Products,1886
+"NRG Energy, Inc.",0.059,NRG Energy,NRG,1992,"Houston, Texas",Utilities,Independent Power Producers & Energy Traders,1992
+"Alcoa, Inc.",0.058,Alcoa,AA,1888.0,"New York, New York",Materials,Aluminum,1888
+"McCormick & Co., Inc.",0.057,McCormick,MKC,1889,"Hunt Valley, Maryland",Consumer Staples,Packaged Foods & Meats,1889
+Leucadia National Corp.,0.057,Leucadia National,LUK,1978.0,"New York, New York",Financials,Multi-Sector Holdings,1978
+Scripps Networks Interactive (Class A),0.057,Scripps Networks Interactive,SNI,2008.0,"Cincinnati, Ohio",Consumer Discretionary,Cable & Satellite,2008
+Pall Corp.,0.057,Pall,PLL,1946.0,"Port Washington, New York",Industrials,Industrial Conglomerates,1946
+"L-3 Communications Holdings, Inc.",0.057,L3Harris,LHX,"2019 (L3 1997, Harris 1895)","Melbourne, Florida",Industrials,Aerospace & Defense,1895
+Tiffany & Co.,0.056,Tiffany,TIF,1837,"New York, New York",Consumer Discretionary,"Apparel, Accessories & Luxury Goods",1837
+Ameren Corp.,0.056,Ameren,AEE,1902,"St. Louis, Missouri",Utilities,Multi-Utilities,1902
+"Nordstrom, Inc.",0.056,Nordstrom,JWN,1901.0,"Seattle, Washington",Consumer Discretionary,Department Stores,1901
+Wyndham Worldwide Corp.,0.056,Wyndham Worldwide,WYN,2006.0,"Parsippany, New Jersey",Consumer Discretionary,"Hotels, Resorts & Cruise Lines",2006
+Lam Research Corp.,0.055,Lam Research,LRCX,1980,"Fremont, California",Information Technology,Semiconductor Materials & Equipment,1980
+"TripAdvisor, Inc.",0.055,Trip Advisor,TRIP,2000.0,"Newton, Massachusetts",Communication Services,Interactive Media & Services,2000
+The AES Corp.,0.055,AES,AES,1981,"Arlington, Virginia",Utilities,Independent Power Producers & Energy Traders,1981
+Unum Group,0.055,Unum,UNM,1999,"Chattanooga, Tennessee",Financials,Life & Health Insurance,1999
+CareFusion Corp.,0.055,Care Fusion,CFN,2009.0,"San Diego, California[4]",Health Care,Health Care Equipment & Services,2009
+Kimco Realty Corp.,0.055,Kimco Realty,KIM,1958,"Jericho, New York",Real Estate,Retail REITs,1958
+"PetSmart, Inc.",0.055,Pet Smart,PETM,1986.0,"Phoenix, Arizona",Consumer Discretionary,Specialty Stores,1986
+The ADT Corp.,0.054,ADT,ADT,1874.0,"Boca Raton, Florida",Industrials,Diversified Commercial Services,1874
+"Varian Medical Systems, Inc.",0.054,Varian Medical,VAR,1948,"Palo Alto, California",Health Care,Health Care Equipment,1948
+"Tyson Foods, Inc. (Class A)",0.054,Tyson Foods,TSN,1935,"Springdale, Arkansas",Consumer Staples,Packaged Foods & Meats,1935
+News Corp. (Class A),0.053,News Corp,NWS,2013 (News Corporation 1980),"New York City, New York",Communication Services,Publishing,1980
+Computer Sciences Corp.,0.053,Computer Sciences,CSC,1959.0,"Falls Church, Virginia",Information Technology,IT Consulting & Services,1959
+"Newell Rubbermaid, Inc.",0.053,Newell Rubbermaid,NWL,1903,"Atlanta, Georgia",Consumer Discretionary,Housewares & Specialties,1903
+Edwards Lifesciences Corp.,0.053,Edwards Lifesciences,EW,1958,"Irvine, California",Health Care,Health Care Equipment,1958
+Molson Coors Brewing Co.(Class B),0.053,Molson Coors,TAP,"2005 (Molson 1786, Coors 1873)","Chicago, Illinois",Consumer Staples,Brewers,1786
+"Microchip Technology, Inc.",0.052,Microchip Technology,MCHP,1989,"Chandler, Arizona",Information Technology,Semiconductors,1989
+The Macerich Co.,0.052,Macerich,MAC,1964.0,"Santa Monica, California",Real Estate,Retail REITs,1964
+"Safeway, Inc.",0.051,Safeway,SWY,1915.0,"Pleasanton, California",Consumer Staples,Food Retail,1915
+"Textron, Inc.",0.051,Textron,TXT,1923,"Providence, Rhode Island",Industrials,Aerospace & Defense,1923
+"Electronic Arts, Inc.",0.051,Electronic Arts,EA,1982,"Redwood City, California",Communication Services,Interactive Home Entertainment,1982
+"CONSOL Energy, Inc.",0.051,Consol Energy,CNX,1864.0,"Cecil Township, Pennsylvania",Energy,Coal & Consumable Fuels,1864
+"Plum Creek Timber Co., Inc.",0.051,Plum Creek Timber,PCL,1989.0,"Seattle, Washington",Financials,REITs,1989
+Masco Corp.,0.051,Masco,MAS,1929,"Livonia, Michigan",Industrials,Building Products,1929
+Nielsen Holdings NV,0.051,Nielsen,NLSN,1923,"New York City, New York",Industrials,Research & Consulting Services,1923
+"Jacobs Engineering Group, Inc.",0.05,Jacobs Engineering,J,1947,"Dallas, Texas",Industrials,Construction & Engineering,1947
+"The Interpublic Group of Cos., Inc.",0.049,Interpublic,IPG,1961 (1930),"New York City, New York",Communication Services,Advertising,1930
+"Comerica, Inc.",0.049,Comerica,CMA,1849,"Dallas, Texas",Financials,Diversified Banks,1849
+"Helmerich & Payne, Inc.",0.049,Helmerich Payne,HP,1920.0,"Tulsa, Oklahoma[5]",Energy,Oil & Gas Drilling,1920
+Campbell Soup Co.,0.049,Campbells,CPB,1869,"Camden, New Jersey",Consumer Staples,Packaged Foods & Meats,1869
+"Airgas, Inc.",0.048,Airgas,ARG,1982.0,"Radnor, Pennsylvania",Materials,Industrial Gases,1982
+"Equifax, Inc.",0.048,Equifax,EFX,1899,"Atlanta, Georgia",Industrials,Research & Consulting Services,1899
+"H&R Block, Inc.",0.048,HR Block,HRB,1955.0,"Kansas City, Missouri",Consumer Discretionary,Specialized Consumer Services,1955
+Monster Beverage Corp.,0.047,Monster Beverage,MNST,2012 (1935),"Corona, California",Consumer Staples,Soft Drinks & Non-alcoholic Beverages,1935
+"Huntington Bancshares, Inc.",0.046,Huntington Bancshares,HBAN,1866,"Columbus, Ohio; Detroit, Michigan",Financials,Regional Banks,1866
+CMS Energy Corp.,0.046,CMS Energy,CMS,1886,"Jackson, Michigan",Utilities,Multi-Utilities,1886
+"Family Dollar Stores, Inc.",0.046,Family Dollar Stores,FDO,1959.0,"Matthews, North Carolina",Consumer Discretionary,General Merchandise Stores,1959
+Cincinnati Financial Corp.,0.046,Cincinnati Financial,CINF,1950,"Fairfield, Ohio",Financials,Property & Casualty Insurance,1950
+"VeriSign, Inc.",0.046,Veri Sign,VRSN,1995,"Reston, Virginia",Information Technology,Internet Services & Infrastructure,1995
+"Denbury Resources, Inc.",0.046,Denbury Resources,DNR,1951.0,"Plano, Texas",Energy,Oil & Gas Exploration & Production,1951
+MeadWestvaco Corp.,0.045,Smurfit West Rock,SW,1934,"Dublin, Ireland",Materials,Paper & Plastic Packaging Products & Materials,1934
+Torchmark Corp.,0.045,Torchmark,TMK,1900.0,"McKinney, Texas",Financials,Life & Health Insurance,1900
+"F5 Networks, Inc.",0.045,F5 Networks,FFIV,1996,"Seattle, Washington",Information Technology,Communications Equipment,1996
+Ball Corp.,0.045,Ball,BALL,1880,"Broomfield, Colorado",Materials,"Metal, Glass & Plastic Containers",1880
+"International Flavors & Fragrances, Inc.",0.045,International Flavors Fragrances,IFF,1889,"New York, New York",Materials,Specialty Chemicals,1889
+Vulcan Materials Co.,0.045,Vulcan Materials,VMC,1909,"Birmingham, Alabama",Materials,Construction Materials,1909
+Harris Corp.,0.044,Harris,HRS,1895.0,"Melbourne, Florida",Industrials,Aerospace & Defense,1895
+"Hospira, Inc.",0.043,Hospira,HSP,2004.0,"Lake Forest, Illinois",Health Care,Health Care Equipment & Services,2004
+"CBRE Group, Inc. (Class A)",0.043,CBRE,CBRE,1906,"Dallas, Texas",Real Estate,Real Estate Services,1906
+SCANA Corp.,0.043,SCANA,SCG,1924.0,"Cayce, South Carolina",Utilities,Multi-Utilities,1924
+"Genworth Financial, Inc. (Class A)",0.042,Genworth Financial,GNW,2004.0,"Richmond, Virginia",Financials,Life & Health Insurance,2004
+"Gannett Co., Inc.",0.041,Gannett,GCI,1906.0,"McLean, Virginia",Consumer Discretionary,Publishing,1906
+"DENTSPLY International, Inc.",0.041,DENTSPLY,XRAY,2016 (1969),"Charlotte, North Carolina",Health Care,Health Care Supplies,1969
+Tesoro Corp.,0.04,Tesoro,TSO,1968.0,"San Antonio, Texas",Energy,Oil & Gas Refining & Marketing & Transportation,1968
+GameStop Corp. (Class A),0.04,Game Stop,GME,1984.0,"Grapevine, Texas",Consumer Discretionary,Computer & Electronics Retail,1984
+Pinnacle West Capital Corp.,0.04,Pinnacle West Capital,PNW,1985,"Phoenix, Arizona",Utilities,Multi-Utilities,1985
+"Darden Restaurants, Inc.",0.04,Darden Restaurants,DRI,1938,"Orlando, Florida",Consumer Discretionary,Restaurants,1938
+"Quanta Services, Inc.",0.039,Quanta Services,PWR,1997,"Houston, Texas",Industrials,Construction & Engineering,1997
+"Fossil Group, Inc.",0.039,Fossil,FOSL,1984.0,"Richardson, Texas",Consumer Discretionary,"Apparel, Accessories & Luxury Goods",1984
+Lennar Corp. (Class A),0.039,Lennar,LEN,1954,"Miami, Florida",Consumer Discretionary,Homebuilding,1954
+"Snap-on, Inc.",0.039,Snapon,SNA,1920,"Kenosha, Wisconsin",Industrials,Industrial Machinery & Supplies & Components,1920
+Hormel Foods Corp.,0.038,Hormel Foods,HRL,1891,"Austin, Minnesota",Consumer Staples,Packaged Foods & Meats,1891
+"Pulte Group, Inc.",0.037,Pulte Homes,PHM,1956,"Atlanta, Georgia",Consumer Discretionary,Homebuilding,1956
+"Expedia, Inc.",0.037,Expedia,EXPE,1996,"Seattle, Washington",Consumer Discretionary,"Hotels, Resorts & Cruise Lines",1996
+"Garmin, Ltd.",0.037,Garmin,GRMN,1989,"Schaffhausen, Switzerland",Consumer Discretionary,Consumer Electronics,1989
+The Goodyear Tire & Rubber Co.,0.037,Goodyear Tire Rubber,GT,1898,"Akron, Ohio",Consumer Discretionary,Tires & Rubber,1898
+"Robert Half International, Inc.",0.036,Robert Half,RHI,1948,"Menlo Park, California",Industrials,Human Resource & Employment Services,1948
+"AGL Resources, Inc.",0.036,AGL Resources,GAS,1856.0,"Atlanta, Georgia",Utilities,Gas Utilities,1856
+"D.R. Horton, Inc.",0.036,DR Horton,DHI,1978,"Arlington, Texas",Consumer Discretionary,Homebuilding,1978
+"Joy Global, Inc.",0.036,Joy Global,JOY,1884.0,"Milwaukee, Wisconsin",Industrials,Industrial Machinery,1884
+"Hasbro, Inc.",0.036,Hasbro,HAS,1923,"Pawtucket, Rhode Island",Consumer Discretionary,Leisure Products,1923
+Cintas Corp.,0.036,Cintas,CTAS,1929,"Mason, Ohio",Industrials,Diversified Support Services,1929
+"Molex, Inc.",0.036,Molex,MOLX,1938.0,"Lisle, Illinois",Information Technology,Electronic Components,1938
+Sealed Air Corp.,0.036,Sealed Air,SEE,1960,"Charlotte, North Carolina",Materials,Paper & Plastic Packaging Products & Materials,1960
+"Xylem, Inc.",0.035,Xylem,XYL,2011,"White Plains, New York",Industrials,Industrial Machinery & Supplies & Components,2011
+Zions Bancorporation,0.034,Zions Bancorp,ZION,1873,"Salt Lake City, Utah",Financials,Regional Banks,1873
+International Game Technology,0.033,International Game Technology,IGT,1975.0,"Reno, Nevada",Consumer Discretionary,Leisure Products,1975
+"QEP Resources, Inc.",0.033,QEP Resources,QEP,2010.0,"Denver, Colorado[8]",Energy,Oil & Gas Exploration & Production,2010
+"Owens-Illinois, Inc.",0.033,Owens Illinois,OI,1903.0,"Perrysburg, Ohio",Materials,Metal & Glass Containers,1903
+"People’s United Financial, Inc.",0.033,Peoples United Financial,PBCT,1842,"Bridgeport, Connecticut",Financials,Thrifts & Mortgage Finance,1842
+"Windstream Holdings, Inc.",0.032,Windstream,WIN,2006.0,"Little Rock, Arkansas",Communication Services,Integrated Telecommunications Services,2006
+ETRADE Financial Corp.,0.031,ETRADE Financial,ETFC,1982.0,"New York, New York",Financials,Investment Banking & Brokerage,1982
+"Total System Services, Inc.",0.031,Total System Services,TSS,1983.0,"Columbus, Georgia",Information Technology,Internet Software & Services,1983
+Peabody Energy Corp.,0.031,Peabody Energy,BTU,1883.0,"St. Louis, Missouri",Energy,Oil & Gas Exploration & Production,1883
+"Pepco Holdings, Inc.",0.031,Pepco,POM,1896.0,Washington D.C,Utilities,Electric Utilities,1896
+"FLIR Systems, Inc.",0.03,FLIR,FLIR,1978,"Wilsonville, Oregon",Information Technology,Electronic Equipment & Instruments,1978
+"Harman International Industries, Inc.",0.03,Harman International,HAR,1953.0,"Stamford, Connecticut",Consumer Discretionary,Consumer Electronics,1953
+Rowan Companies PLC (Class A),0.03,Rowan Companies,RDC,1923.0,"Houston, Texas",Energy,Oil & Gas Drilling,1923
+"Iron Mountain, Inc.",0.03,Iron Mountain,IRM,1951,"Portsmouth, New Hampshire",Real Estate,Other Specialized REITs,1951
+"Integrys Energy Group, Inc.",0.029,Integrys Energy,TEG,1883.0,"Chicago, Illinois",Utilities,Gas Utilities,1883
+Avery Dennison Corp.,0.029,Avery Dennison,AVY,1935,"Mentor, Ohio",Materials,Paper & Plastic Packaging Products & Materials,1935
+"Diamond Offshore Drilling, Inc.",0.029,Diamond Offshore Drilling,DO,1953.0,"Houston, Texas",Energy,Oil & Gas Drilling,1953
+"Leggett & Platt, Inc.",0.029,Leggett Platt,LEG,1883,"Carthage, Missouri",Consumer Discretionary,Home Furnishings,1883
+LSI Corp.,0.029,LSI,LSI,1981.0,"Milpitas, California",Information Technology,Semiconductors,1981
+Tenet Healthcare Corp.,0.029,Tenet Healthcare,THC,1967.0,"Dallas, Texas",Health Care,Health Care Facilities,1967
+"Hudson City Bancorp, Inc.",0.029,Hudson City Bancorp,HCBK,1868.0,"Paramus, New Jersey",Financials,Thrifts & Mortgage Finance,1868
+"Assurant, Inc.",0.028,Assurant,AIZ,1892,"Atlanta, Georgia",Financials,Multi-line Insurance,1892
+Dun & Bradstreet Corp.,0.028,Dun Bradstreet,DNB,1841.0,"Short Hills, New Jersey",Industrials,Data Processing Services,1841
+"PerkinElmer, Inc.",0.028,Perkin Elmer,PKI,1937,"Waltham, Massachusetts",Health Care,Health Care Equipment,1937
+"Nabors Industries, Ltd.",0.028,Nabors,NBR,1952.0,"Hamilton, Bermuda",Energy,Oil & Gas Drilling,1952
+Frontier Communications Corp.,0.028,Frontier Communications,FTR,1935.0,"Stamford, Connecticut",Communication Services,Integrated Telecommunications Services,1935
+Apartment Investment & Management Co. (Class A),0.027,Apartment Investment Management,AIV,1994 (1975),"Denver, Colorado",Real Estate,Residential REITs,1975
+"Urban Outfitters, Inc.",0.027,Urban Outfitters,URBN,1970.0,"Philadelphia, Pennsylvania",Consumer Discretionary,Apparel Retail,1970
+"Jabil Circuit, Inc.",0.027,Jabil Circuit,JBL,1966,"St. Petersburg, Florida",Information Technology,Electronic Manufacturing Services,1966
+"Bemis Co., Inc.",0.026,Bemis,BMS,1858.0,"Neenah, Wisconsin",Materials,Paper Packaging,1858
+"WPX Energy, Inc.",0.026,WPX Energy,WPX,2011.0,"Tulsa, Oklahoma",Energy,Integrated Oil & Gas,2011
+"Legg Mason, Inc.",0.026,Legg Mason,LM,1899.0,"Baltimore, Maryland",Financials,Asset Management & Custody Banks,1899
+"The NASDAQ OMX Group, Inc.",0.025,Nasdaq,NDAQ,1971,"New York City, New York",Financials,Financial Exchanges & Data,1971
+Newfield Exploration Co.,0.025,Newfield Exploration,NFX,1988.0,"Houston, Texas",Energy,Oil & Gas Exploration & Production,1988
+Cablevision Systems Corp. (Class A),0.024,Cablevision,CVC,1973.0,"Bethpage, New York",Consumer Discretionary,Broadcasting & Cable TV,1973
+"Pitney Bowes, Inc.",0.024,Pitney Bowes,PBI,1920.0,"Stamford, Connecticut",Industrials,"Technology, Hardware, Software and Supplies",1920
+JDS Uniphase Corp.,0.023,JDS Uniphase,JDSU,1981.0,"Milpitas, California",Information Technology,Communications Equipment,1981
+"Patterson Cos., Inc.",0.022,Patterson,PDCO,1877.0,"St. Paul, Minnesota",Health Care,Health Care Supplies,1877
+"TECO Energy, Inc.",0.022,TECO Energy,TE,1899.0,"Tampa, Florida",Utilities,Electric Utilities,1899
+"AutoNation, Inc.",0.022,Auto Nation,AN,1996.0,"Fort Lauderdale, Florida",Consumer Discretionary,Specialty Stores,1996
+"Allegheny Technologies, Inc.",0.022,Allegheny Technologies,ATI,1960.0,"Pittsburgh, Pennsylvania",Materials,Diversified Metals & Mining,1960
+"Teradyne, Inc.",0.021,Teradyne,TER,1960,"North Reading, Massachusetts",Information Technology,Semiconductor Materials & Equipment,1960
+"Cliffs Natural Resources, Inc.",0.021,Cliffs Natural Resources,CLF,1847.0,"Cleveland, Ohio",Materials,Diversified Metals & Mining,1847
+"Ryder System, Inc.",0.021,Ryder,R,1933.0,"Miami, Florida",Industrials,Industrial Conglomerates,1933
+United States Steel Corp.,0.019,US Steel,X,1901.0,"Pittsburgh, Pennsylvania",Materials,Steel,1901
+Abercrombie & Fitch Co. (Class A),0.019,Abercrombie Fitch,ANF,1892.0,"New Albany, Ohio",Consumer Discretionary,Apparel Retail,1892
+The Washington Post Co.(Class B),0.019,Washington Post,WPO,1877.0,Washington D.C,Consumer Discretionary,Publishing,1877
+"J.C. Penney Co., Inc.",0.018,JC Penney,JCP,1902.0,"Plano, Texas",Consumer Discretionary,Department Stores,1902
+"First Solar, Inc.",0.018,First Solar,FSLR,1999,"Tempe, Arizona",Information Technology,Semiconductors,1999
